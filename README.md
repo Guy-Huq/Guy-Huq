@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**Guy-Huq/Guy-Huq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
 
-Here are some ideas to get you started:
+> IT student at **VNU-UET** — quietly building systems, learning new things, and always up for good collaborations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📍 Based in Hanoi, Vietnam
+- 📫 Contact: **le23122007@gmail.com**
+
+---
+
+<p align="left">
+  <img src="https://img.shields.io/badge/VNU--UET-IT%20Student-4a6fa5?style=flat-square" alt="VNU-UET" />
+  
